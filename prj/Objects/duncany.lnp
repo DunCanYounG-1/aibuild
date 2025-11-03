@@ -1,0 +1,8 @@
+".\Objects\STARTUP.obj",
+".\Objects\main.obj",
+".\Objects\seg.obj",
+".\Objects\key.obj",
+".\Objects\led.obj",
+".\Objects\init.obj" 
+TO ".\Objects\duncany" 
+PRINT(".\Listings\duncany.m51") RAMSIZE(256) 

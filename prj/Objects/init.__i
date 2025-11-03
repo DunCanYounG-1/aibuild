@@ -1,0 +1,1 @@
+"..\src\driver\init.c" OPTIMIZE (8,SPEED) BROWSE INCDIR(..\src\driver) DEBUG OBJECTEXTEND PRINT(.\Listings\init.lst) OBJECT(.\Objects\init.obj)

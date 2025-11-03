@@ -1,0 +1,1 @@
+"..\src\user\main.c" OPTIMIZE (8,SPEED) BROWSE INCDIR(..\src\driver) DEBUG OBJECTEXTEND PRINT(.\Listings\main.lst) OBJECT(.\Objects\main.obj)
